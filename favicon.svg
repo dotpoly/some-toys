@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>some toys</title>
+  <rect width="64" height="64" rx="16" fill="#111526"/>
+  <path d="M-8 63C5 47 29 46 49 54c9 4 17 7 23 6v14H-8Z" fill="#d7fb57"/>
+  <path d="M32 12c11 0 20 8 20 20s-9 21-20 21S12 44 12 32s9-20 20-20Z" fill="#809aff"/>
+  <path d="M32 12c11 0 20 8 20 20s-9 21-20 21S12 44 12 32s9-20 20-20Z" fill="url(#shine)"/>
+  <circle cx="24.5" cy="29.5" r="3.2" fill="#111526"/>
+  <circle cx="39.5" cy="29.5" r="3.2" fill="#111526"/>
+  <path d="M24 38c4.5 5 11.5 5 16 0" fill="none" stroke="#111526" stroke-linecap="round" stroke-width="3.5"/>
+  <defs>
+    <linearGradient id="shine" x1="18" y1="14" x2="48" y2="51" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3f1ff" stop-opacity=".88"/>
+      <stop offset=".53" stop-color="#a6b7ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#536de1" stop-opacity=".4"/>
+    </linearGradient>
+  </defs>
+</svg>
