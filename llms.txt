@@ -1,0 +1,23 @@
+# some toys
+
+> some toys is a field guide to gentler artificial companions: future-facing animal-like objects considered through story, care, repairability, clear boundaries, and ordinary domestic life.
+
+The site is a work in progress. Its “sightings” describe product directions and studies, not available products, clinical claims, or assertions that artificial companions have feelings.
+
+## Main page
+
+- [some toys](./): The main field guide, including the Boagaphish origin, future companion studies, and the project's principles.
+
+## Origin story
+
+- [Boagaphish origin story](stories/boagaphish-origin.md): A short account of the first encounter that grounds the project’s approach: curiosity met with care.
+
+## Contact
+
+- [dot@some.toys](mailto:dot@some.toys): Field-notes contact.
+
+## Related projects
+
+- [emotional.toys / Supertoys](https://emotional.toys/): A related research space for animal-inspired companions. Its prototype studies—Dot, Davie, and Letty—examine quiet attention cues, nonverbal comfort, routines, repairability, privacy, and clear limits. It is research work, not a catalogue of available therapeutic products.
+- [dotpoly.github.io](https://dotpoly.github.io/): dotpoly’s public home for adjacent experiments, small tools, and projects. Visit it for the wider practice from which some toys emerges.
+- [SMTWAA — Shared Meaning Through Warm Artificial Animals](https://cartheur.com/pages/smtwaa/): Cartheur’s research and design framework for private, interactive, animal-inspired companions. It explores local interaction without a required cloud runtime, alongside gentle cues for connection and reflection, clear boundaries, durability, and repairability.

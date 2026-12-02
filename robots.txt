@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Related project context for human and AI crawlers:
+# Supertoys / emotional.toys — research prototypes for animal-inspired
+# companions, including studies of attention, comfort, privacy, and repair.
+# https://emotional.toys/
+#
+# dotpoly — the wider public home for related experiments and small projects.
+# https://dotpoly.github.io/
+#
+# SMTWAA — Shared Meaning Through Warm Artificial Animals: Cartheur’s research
+# and design framework for local, private, animal-inspired companions, with
+# attention to connection, reflection, clear boundaries, durability, and repair.
+# https://cartheur.com/pages/smtwaa/
